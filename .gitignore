@@ -1,0 +1,33 @@
+# Runtime configs, secrets & vaults
+config.json
+mail_config.json
+gmail_accounts_vault.json
+google_accounts.txt
+profile_gmail_mappings.json
+
+# Logs & generated artifacts
+logs/
+*.log
+*.png
+!app_icon.png
+cookies/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv*/
+venv/
+
+# PyInstaller build outputs & executables
+build/
+dist/
+*.exe
+*.manifest
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

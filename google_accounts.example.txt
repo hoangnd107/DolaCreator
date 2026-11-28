@@ -1,0 +1,4 @@
+# Existing Google accounts for auto-login mode (one per line: email:password or email|password)
+# Example:
+# user1@gmail.com:your_password_here
+# user2@gmail.com:your_password_here

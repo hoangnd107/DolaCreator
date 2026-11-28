@@ -1,0 +1,8 @@
+{
+  "email_provider": "Temp-Mail.io",
+  "hostinger_domain": "yourdomain.com",
+  "hostinger_email": "main@yourdomain.com",
+  "hostinger_password": "your_email_password",
+  "hostinger_imap_host": "imap.hostinger.com",
+  "hostinger_imap_port": 993
+}
